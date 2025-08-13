@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureNet Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        header {
+            background-color: #0f172a;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: #f8fafc;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #00CFFF;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(to bottom right, #0f172a, #1e293b);
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #cbd5e1;
+        }
+        .cta-button {
+            padding: 12px 25px;
+            background-color: #00CFFF;
+            color: #0f172a;
+            border: none;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .cta-button:hover {
+            background-color: #06b6d4;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: #00CFFF;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service-card {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .testimonial {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+        input, textarea {
+            padding: 10px;
+            border-radius: 6px;
+            border: none;
+            font-size: 1rem;
+        }
+        input[type="submit"] {
+            background-color: #00CFFF;
+            color: #0f172a;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #06b6d4;
+        }
+        footer {
+            background-color: #0f172a;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SecureNet Solutions</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Protecting Your Digital World</h1>
+    <p>Cutting-edge cyber security solutions to safeguard your data, prevent breaches, and ensure digital peace of mind.</p>
+    <button class="cta-button">Get Secured Now</button>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>At SecureNet Solutions, we specialize in identifying vulnerabilities before attackers can exploit them. With over a decade of combined experience in penetration testing, threat analysis, and digital forensics, our team ensures that your systems are resilient against the ever-evolving cyber threat landscape.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>Penetration Testing</h3>
+            <p>Simulated cyber-attacks to identify and fix vulnerabilities before criminals find them.</p>
+        </div>
+        <div class="service-card">
+            <h3>Vulnerability Assessment</h3>
+            <p>Comprehensive scans and reports to strengthen your systems’ defenses.</p>
+        </div>
+        <div class="service-card">
+            <h3>Incident Response</h3>
+            <p>Rapid containment and investigation of security breaches to minimize damage.</p>
+        </div>
+        <div class="service-card">
+            <h3>Security Awareness Training</h3>
+            <p>Educating employees on safe online practices and social engineering prevention.</p>
+        </div>
+    </div>
+</section>
+
+<section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial">"SecureNet Solutions helped us identify critical vulnerabilities before launch. Highly professional." — Alex R., Tech Startup Founder</div>
+    <div class="testimonial">"Thanks to their training, our staff is more aware and proactive about cyber threats." — Jamie L., Operations Manager</div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+<footer>
+    © 2025 SecureNet Solutions — All Rights Reserved | Privacy Policy | Terms of Service
+</footer>
+
+</body>
+</html>
